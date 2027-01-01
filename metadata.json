@@ -1,0 +1,6 @@
+{
+  "name": "Clearledger",
+  "description": "An interactive personal expense and budget tracker with live balance updates, monthly budget progress bars, spending breakdown charts, CSV export, and local storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
